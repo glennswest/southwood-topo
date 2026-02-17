@@ -91,7 +91,7 @@ topo-map/
 1. Push to a GitHub repo
 2. Go to **Settings → Pages**
 3. Set source to **Deploy from a branch** → `main` / `/ (root)`
-4. Your map will be live at `https://glennswest.github.io/wouthwood-topo/`
+4. Your map will be live at `https://glennswest.github.io/southwood-topo/`
 
 ## License
 

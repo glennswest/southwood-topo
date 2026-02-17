@@ -21,7 +21,8 @@
   const tileLayers = {};
   for (const [key, cfg] of Object.entries(layers)) {
     tileLayers[key] = L.tileLayer(cfg.url, {
-      maxZoom: cfg.maxZoom,
+      maxNativeZoom: cfg.maxNativeZoom,
+      maxZoom: maxZoom,
       attribution: cfg.attribution,
     });
   }

@@ -18,35 +18,42 @@ const MAP_CONFIG = {
   // Initial map settings
   defaultZoom: 16,
   minZoom: 5,
-  maxZoom: 18,
+  maxZoom: 20,
 
   // Tile layer definitions
+  // maxNativeZoom = tile source's actual max; tiles stretch beyond that
   layers: {
     topo: {
       label: "Topo Map",
       url: "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",
       attribution:
         '© <a href="https://opentopomap.org">OpenTopoMap</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/">CC-BY-SA</a>)',
-      maxZoom: 17,
+      maxNativeZoom: 17,
+    },
+    usgsTopo: {
+      label: "USGS Topo",
+      url: "https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}",
+      attribution: "USGS The National Map",
+      maxNativeZoom: 16,
     },
     usgsImageryTopo: {
       label: "USGS Imagery + Topo",
       url: "https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryTopo/MapServer/tile/{z}/{y}/{x}",
       attribution: "USGS The National Map",
-      maxZoom: 20,
+      maxNativeZoom: 20,
     },
     satellite: {
       label: "Satellite",
       url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
       attribution: "© Esri, Maxar, Earthstar Geographics",
-      maxZoom: 19,
+      maxNativeZoom: 19,
     },
     street: {
       label: "Street Map",
       url: "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
       attribution:
         '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
-      maxZoom: 19,
+      maxNativeZoom: 19,
     },
   },
 
